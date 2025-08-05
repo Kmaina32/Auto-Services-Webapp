@@ -1,7 +1,17 @@
+
+'use client';
+
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { ShieldCheck } from 'lucide-react';
+import { useState, useEffect } from 'react';
 
 export default function PrivacyPolicyPage() {
+  const [date, setDate] = useState('');
+
+  useEffect(() => {
+    setDate(new Date().toLocaleDateString());
+  }, []);
+
   return (
     <div className="bg-background">
       <div className="container mx-auto px-4 py-16 md:py-24">
@@ -14,7 +24,7 @@ export default function PrivacyPolicyPage() {
                   </div>
               </div>
               <CardTitle className="font-headline text-4xl">Privacy Policy</CardTitle>
-              <p className="text-muted-foreground">Last Updated: {new Date().toLocaleDateString()}</p>
+              <p className="text-muted-foreground">Last Updated: {date}</p>
             </CardHeader>
             <CardContent className="space-y-8 text-muted-foreground leading-relaxed">
               <section>
