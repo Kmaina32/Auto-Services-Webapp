@@ -5,8 +5,8 @@ import { Mail, Phone, MapPin } from 'lucide-react';
 
 const socialLinks = [
     { name: 'Youtube', href: 'https://www.youtube.com/@4real_ke'},
-    { name: 'Instagram', href: '#'},
-    { name: 'TikTok', href: '#'},
+    { name: 'Instagram', href: 'https://www.instagram.com/4real.ke/'},
+    { name: 'TikTok', href: 'https://www.tiktok.com/@4real_ke'},
     { name: 'Facebook', href: '#'},
 ];
 

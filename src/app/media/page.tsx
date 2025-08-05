@@ -16,16 +16,28 @@ const socialPlatforms = [
     description: 'Quick tips, behind-the-scenes clips, and fun content.', 
     embed: <div className="aspect-[9/16] bg-muted rounded-md flex items-center justify-center text-muted-foreground">TikTok Embed</div>,
     handle: '@4real.ke',
-    link: '#',
+    link: 'https://www.tiktok.com/@4real_ke',
   },
   { 
     name: 'Instagram', 
     description: 'Stunning photos, community stories, and daily updates.', 
     embed: <div className="aspect-square bg-muted rounded-md flex items-center justify-center text-muted-foreground">Instagram Embed</div>,
     handle: '@4real.ke',
-    link: '#',
+    link: 'https://www.instagram.com/4real.ke/',
   },
 ];
+
+const featuredTrips = [
+    {
+        embed: <iframe className="w-full h-full" src="https://www.youtube.com/embed/dgoR1wqsE18" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>,
+    },
+    {
+        embed: <iframe className="w-full h-full" src="https://www.youtube.com/embed/gJuyXO6P5us" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>,
+    },
+    {
+        embed: <iframe className="w-full h-full" src="https://www.youtube.com/embed/zjYY7VNP74s" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>,
+    }
+]
 
 export default function MediaPage() {
   return (
@@ -69,19 +81,12 @@ export default function MediaPage() {
             className="w-full"
           >
             <CarouselContent>
-              {Array.from({ length: 5 }).map((_, index) => (
+              {featuredTrips.map((trip, index) => (
                 <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                   <div className="p-1">
                     <Card>
                       <CardContent className="flex aspect-video items-center justify-center p-0 rounded-lg overflow-hidden">
-                        <Image
-                          src={`https://placehold.co/600x400.png`}
-                          data-ai-hint="off-roading landscape"
-                          alt={`Off-roading trip photo ${index + 1}`}
-                          width={600}
-                          height={400}
-                          className="w-full h-full object-cover"
-                        />
+                        {trip.embed}
                       </CardContent>
                     </Card>
                   </div>
