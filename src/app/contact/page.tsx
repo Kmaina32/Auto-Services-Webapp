@@ -7,7 +7,7 @@ const socialLinks = [
     { name: 'Youtube', href: 'https://www.youtube.com/@4real_ke'},
     { name: 'Instagram', href: 'https://www.instagram.com/4real.ke/'},
     { name: 'TikTok', href: 'https://www.tiktok.com/@4real_ke'},
-    { name: 'Facebook', href: '#'},
+    { name: 'Facebook', href: 'https://web.facebook.com/4real.ke/?_rdc=1&_rdr'},
 ];
 
 export default function ContactPage() {
