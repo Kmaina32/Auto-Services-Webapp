@@ -16,9 +16,9 @@ export default function AboutPage() {
         {/* Hero Section */}
         <section className="relative h-[40vh] rounded-lg overflow-hidden flex items-center justify-center text-center p-4 mb-16">
           <Image
-            src="https://placehold.co/1200x400.png"
+            src="https://pbs.twimg.com/profile_banners/1539101019241689089/1743401986/1500x500"
             alt="Joan of 4Real.KE"
-            data-ai-hint="woman mechanic"
+            data-ai-hint="off-road vehicle"
             fill
             className="object-cover"
           />
@@ -44,7 +44,7 @@ export default function AboutPage() {
                 </CardHeader>
                 <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
-                    Joan is a highly skilled car inspection and repair professional with a reputation for precision and integrity. Specializing in pre-purchase vehicle inspections, she ensures that every car meets the highest safety and performance standards, giving clients peace of mind before they hit the road. Her thorough approach and deep understanding of automotive mechanics have earned her praise from clients and peers alike, with many lauding her as a trusted authority in Kenya’s car inspection industry.
+                    Joan is a highly skilled car inspection and repair professional with a reputation for precision and integrity. Specializing in pre-purchase vehicle inspections, she ensures that every car meets the highest safety and performance standards, giving clients peace of mind before they hit the road. Her thorough approach and deep understanding of automotive mechanics have earned her praise from clients and peers alike, with many lauding her as a trusted authority in Kenya’s car inspection industry. Whether you’re buying a used vehicle or need a detailed assessment, Joan’s expertise—honed through hands-on experience and training with industry leaders like Precision Auto KE—guarantees quality and reliability.
                     </p>
                 </CardContent>
             </Card>
@@ -54,7 +54,7 @@ export default function AboutPage() {
                 </CardHeader>
                 <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
-                    When she’s not under the hood, Joan is out conquering Kenya’s toughest off-road challenges. A self-proclaimed “mud-loving Kenyan,” she takes on rugged terrains with her Japanese-engineered vehicles, fearlessly competing against the best in the field. Her victories in off-road challenges showcase her skill, determination, and love for adventure.
+                    When she’s not under the hood, Joan is out conquering Kenya’s toughest off-road challenges. A self-proclaimed “mud-loving Kenyan,” she takes on rugged terrains with her Japanese-engineered vehicles, fearlessly competing against the best in the field. Her victories in off-road challenges showcase her skill, determination, and love for adventure. Joan’s passion for off-roading isn’t just about the thrill—it’s about pushing boundaries, defying expectations, and inspiring others to embrace their inner strength.
                     </p>
                 </CardContent>
             </Card>
@@ -64,7 +64,7 @@ export default function AboutPage() {
                 </CardHeader>
                 <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
-                    Joan’s drive extends beyond the garage and the trails. A fierce advocate for what’s right, she uses her platform to fight for fairness and support those in need. Her dedication to empowering others through mentorship and opportunity shines through in her actions, making her a role model for aspiring professionals and adventurers alike.
+                    Joan’s drive extends beyond the garage and the trails. A fierce advocate for what’s right, she uses her platform to fight for fairness and support those in need. In August 2025, she challenged a fellow off-road enthusiast to a dare, pledging to sponsor a needy student’s college or university education—a testament to her commitment to giving back. Her work with Precision Auto KE and her growing team of inspectors also reflects her dedication to empowering others through mentorship and opportunity. Joan’s heart for community shines through in her actions, making her a role model for aspiring professionals and adventurers alike.
                     </p>
                 </CardContent>
             </Card>
@@ -74,7 +74,7 @@ export default function AboutPage() {
                 </CardHeader>
                 <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
-                    With dreams as big as the Kenyan skies, Joan is committed to expanding her impact, whether through delivering top-notch vehicle inspections, dominating off-road challenges, or uplifting her community. Her mantra, “Do you see brighter days ahead?” reflects her optimism and drive to create a better future for herself and those she serves.
+                    With dreams as big as the Kenyan skies, Joan envisions a future where AI robots roam Mars—a nod to her forward-thinking mindset and boundless imagination. Closer to home, she’s committed to expanding her impact, whether through delivering top-notch vehicle inspections, dominating off-road challenges, or uplifting her community. Her mantra, “Do you see brighter days ahead?” reflects her optimism and drive to create a better future for herself and those she serves.
                     </p>
                 </CardContent>
             </Card>
