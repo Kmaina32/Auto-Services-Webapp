@@ -9,7 +9,7 @@ export default function ShopPage() {
     <div className="bg-background">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-headline font-bold">4low KE Merch Shop</h1>
+          <h1 className="text-4xl md:text-5xl font-headline font-bold">4Real.KE Merch Shop</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
             Gear up for your next adventure. High-quality apparel and accessories for the true enthusiast.
           </p>

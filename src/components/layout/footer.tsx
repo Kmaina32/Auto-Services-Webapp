@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Logo } from '@/components/ui/logo';
 
 const socialLinks = [
-  { name: 'Youtube', href: '#', icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-youtube"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17Z"/><path d="m10 15 5-3-5-3z"/></svg> },
+  { name: 'Youtube', href: 'https://www.youtube.com/@4real_ke', icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-youtube"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17Z"/><path d="m10 15 5-3-5-3z"/></svg> },
   { name: 'Instagram', href: '#', icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg> },
   { name: 'TikTok', href: '#', icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-music-4"><path d="M9 18V5l12-2v13"/><path d="m9 9 12-2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> },
   { name: 'Facebook', href: '#', icon: <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> },
@@ -19,7 +19,7 @@ export function Footer() {
               <Logo className="h-12 w-auto" />
             </Link>
             <p className="text-sm text-muted-foreground">
-              4 low and pull through that terrain. Your trusted partner in automotive inspections and off-road adventures.
+              4Real and pull through that terrain. Your trusted partner in automotive inspections and off-road adventures.
             </p>
             <div className="flex gap-2 mt-2">
               {socialLinks.map((social) => (
@@ -51,14 +51,14 @@ export function Footer() {
           <div>
             <h3 className="font-headline font-semibold mb-4">Contact Us</h3>
             <ul className="space-y-2 text-sm">
-              <li><a href="mailto:contact@4lowke.com" className="hover:text-primary">contact@4lowke.com</a></li>
-              <li><a href="tel:+254123456789" className="hover:text-primary">+254 123 456 789</a></li>
+              <li><a href="mailto:contact@4real.ke" className="hover:text-primary">contact@4real.ke</a></li>
+              <li><a href="tel:+254729686646" className="hover:text-primary">+254 729 686 646</a></li>
               <li className="text-muted-foreground">Nairobi, Kenya</li>
             </ul>
           </div>
         </div>
         <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} 4low KE. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} 4Real.KE. All rights reserved.</p>
         </div>
       </div>
     </footer>

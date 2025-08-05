@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Mail, Phone, MapPin } from 'lucide-react';
 
 const socialLinks = [
-    { name: 'Youtube', href: '#'},
+    { name: 'Youtube', href: 'https://www.youtube.com/@4real_ke'},
     { name: 'Instagram', href: '#'},
     { name: 'TikTok', href: '#'},
     { name: 'Facebook', href: '#'},
@@ -36,7 +36,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold">WhatsApp / Call</h3>
                     <Button variant="link" asChild className="p-0 h-auto">
-                        <a href="tel:+254123456789" className="text-muted-foreground">+254 123 456 789</a>
+                        <a href="tel:+254729686646" className="text-muted-foreground">+254 729 686 646</a>
                     </Button>
                   </div>
                 </div>
@@ -47,7 +47,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold">Email</h3>
                      <Button variant="link" asChild className="p-0 h-auto">
-                        <a href="mailto:contact@4lowke.com" className="text-muted-foreground">contact@4lowke.com</a>
+                        <a href="mailto:contact@4real.ke" className="text-muted-foreground">contact@4real.ke</a>
                      </Button>
                   </div>
                 </div>

@@ -7,22 +7,22 @@ const socialPlatforms = [
   { 
     name: 'YouTube', 
     description: 'In-depth reviews, tutorials, and epic off-road adventures.', 
-    embed: <div className="aspect-video bg-muted rounded-md flex items-center justify-center text-muted-foreground">YouTube Embed</div>,
-    handle: '@4lowKE',
-    link: '#',
+    embed: <iframe className="w-full aspect-video rounded-md" src="https://www.youtube.com/embed/dgoR1wqsE18" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>,
+    handle: '@4Real.KE',
+    link: 'https://www.youtube.com/@4real_ke',
   },
   { 
     name: 'TikTok', 
     description: 'Quick tips, behind-the-scenes clips, and fun content.', 
     embed: <div className="aspect-[9/16] bg-muted rounded-md flex items-center justify-center text-muted-foreground">TikTok Embed</div>,
-    handle: '@4lowke',
+    handle: '@4real.ke',
     link: '#',
   },
   { 
     name: 'Instagram', 
     description: 'Stunning photos, community stories, and daily updates.', 
     embed: <div className="aspect-square bg-muted rounded-md flex items-center justify-center text-muted-foreground">Instagram Embed</div>,
-    handle: '@4low.ke',
+    handle: '@4real.ke',
     link: '#',
   },
 ];
@@ -32,7 +32,7 @@ export default function MediaPage() {
     <div className="bg-background">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-headline font-bold">4low KE Media Hub</h1>
+          <h1 className="text-4xl md:text-5xl font-headline font-bold">4Real.KE Media Hub</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
             Follow our journey across platforms. From detailed builds on YouTube to quick clips on TikTok, we've got you covered.
           </p>

@@ -22,7 +22,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 flex flex-col items-center gap-6 px-4">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-bold drop-shadow-lg">
-            4 low and pull through that terrain
+            4Real and pull through that terrain
           </h1>
           <p className="text-lg md:text-xl max-w-2xl text-primary-foreground/90">
             Your hub for Pre-Purchase Inspections, off-roading adventures, and exclusive merch.
@@ -35,7 +35,7 @@ export default function Home() {
               <Link href="/shop">Shop Merch</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="font-bold text-lg bg-transparent border-primary text-primary hover:bg-primary hover:text-primary-foreground">
-              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/@4real_ke" target="_blank" rel="noopener noreferrer">
                 <Youtube className="mr-2 h-6 w-6" />
                 Watch on YouTube
               </a>
@@ -69,13 +69,13 @@ export default function Home() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="aspect-video bg-muted rounded-lg overflow-hidden">
-                <Image src="https://placehold.co/600x400.png" data-ai-hint="off-roading kenya" alt="Media thumbnail 1" width={600} height={400} className="w-full h-full object-cover"/>
+                <iframe className="w-full h-full" src="https://www.youtube.com/embed/dgoR1wqsE18" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
             </div>
             <div className="aspect-video bg-muted rounded-lg overflow-hidden">
-                <Image src="https://placehold.co/600x400.png" data-ai-hint="car inspection" alt="Media thumbnail 2" width={600} height={400} className="w-full h-full object-cover"/>
+                <iframe className="w-full h-full" src="https://www.youtube.com/embed/IEYa8A_Mk-0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
             </div>
             <div className="aspect-video bg-muted rounded-lg overflow-hidden">
-                <Image src="https://placehold.co/600x400.png" data-ai-hint="automotive workshop" alt="Media thumbnail 3" width={600} height={400} className="w-full h-full object-cover"/>
+                <iframe className="w-full h-full" src="https://www.youtube.com/embed/qO64l9p2D-E" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
             </div>
           </div>
           <div className="text-center mt-8">

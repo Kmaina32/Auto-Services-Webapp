@@ -6,8 +6,8 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: '4low KE Hub',
-  description: '4low KE | Off-roading, PPI, and Merch',
+  title: '4Real.KE Hub',
+  description: '4Real.KE | Off-roading, PPI, and Merch',
 };
 
 export default function RootLayout({

@@ -3,8 +3,8 @@ import type { Product } from '@/lib/types';
 export const products: Product[] = [
   {
     id: '1',
-    name: '4LOW KE Signature Tee',
-    description: 'Classic comfort meets rugged style. This 100% cotton t-shirt features the iconic 4LOW KE logo, perfect for on and off the trail.',
+    name: '4Real.KE Signature Tee',
+    description: 'Classic comfort meets rugged style. This 100% cotton t-shirt features the iconic 4Real.KE logo, perfect for on and off the trail.',
     price: 2500,
     images: ['https://placehold.co/600x600.png', 'https://placehold.co/600x600.png', 'https://placehold.co/600x600.png'],
     category: 'T-shirts',
@@ -22,7 +22,7 @@ export const products: Product[] = [
   {
     id: '3',
     name: 'Off-Road Decal Pack',
-    description: 'Show your 4LOW KE pride with this pack of 5 high-quality, weather-resistant vinyl stickers. Perfect for your rig, toolbox, or laptop.',
+    description: 'Show your 4Real.KE pride with this pack of 5 high-quality, weather-resistant vinyl stickers. Perfect for your rig, toolbox, or laptop.',
     price: 800,
     images: ['https://placehold.co/600x600.png'],
     category: 'Stickers',
@@ -31,7 +31,7 @@ export const products: Product[] = [
   {
     id: '4',
     name: 'Trailblazer Snapback Cap',
-    description: 'Keep the sun out of your eyes with our stylish and breathable snapback cap. Features an embroidered 4LOW KE logo on the front.',
+    description: 'Keep the sun out of your eyes with our stylish and breathable snapback cap. Features an embroidered 4Real.KE logo on the front.',
     price: 2000,
     images: ['https://placehold.co/600x600.png', 'https://placehold.co/600x600.png'],
     category: 'Caps',
@@ -58,7 +58,7 @@ export const products: Product[] = [
   {
     id: '7',
     name: 'Adventure-Ready Beanie',
-    description: 'A warm and snug beanie for chilly evenings or high-altitude adventures. Features a woven 4LOW KE patch.',
+    description: 'A warm and snug beanie for chilly evenings or high-altitude adventures. Features a woven 4Real.KE patch.',
     price: 1800,
     images: ['https://placehold.co/600x600.png'],
     category: 'Accessories',
