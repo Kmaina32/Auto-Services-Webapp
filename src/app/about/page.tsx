@@ -71,7 +71,7 @@ export default function AboutPage() {
              <Card>
                 <CardHeader>
                     <CardTitle className="font-headline flex items-center gap-2"><Rocket /> A Vision for the Future</CardTitle>
-                </CardHeader>
+                </Header>
                 <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
                     With dreams as big as the Kenyan skies, Joan is committed to expanding her impact, whether through delivering top-notch vehicle inspections, dominating off-road challenges, or uplifting her community. Her mantra, “Do you see brighter days ahead?” reflects her optimism and drive to create a better future for herself and those she serves.
@@ -83,11 +83,11 @@ export default function AboutPage() {
             <Card>
               <CardContent className="p-6">
                 <Image
-                  src="https://placehold.co/600x800.png"
-                  alt="Founder working on a car"
-                  data-ai-hint="woman car"
-                  width={600}
-                  height={800}
+                  src="https://pbs.twimg.com/profile_images/1823792718734086145/HRQ4MIWy_400x400.jpg"
+                  alt="Joan of 4Real.KE"
+                  data-ai-hint="woman portrait"
+                  width={400}
+                  height={400}
                   className="rounded-md object-cover w-full h-auto"
                 />
               </CardContent>
