@@ -71,7 +71,7 @@ export default function AboutPage() {
              <Card>
                 <CardHeader>
                     <CardTitle className="font-headline flex items-center gap-2"><Rocket /> A Vision for the Future</CardTitle>
-                </Header>
+                </CardHeader>
                 <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
                     With dreams as big as the Kenyan skies, Joan is committed to expanding her impact, whether through delivering top-notch vehicle inspections, dominating off-road challenges, or uplifting her community. Her mantra, “Do you see brighter days ahead?” reflects her optimism and drive to create a better future for herself and those she serves.
