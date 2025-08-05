@@ -22,9 +22,9 @@ export const products: Product[] = [
   {
     id: '3',
     name: 'Off-Road Decal Pack',
-    description: 'Show your 4Real.KE pride with this pack of 5 high-quality, weather-resistant vinyl stickers. Perfect for your rig, toolbox, or laptop.',
+    description: 'Show your 4Real.KE pride with this pack of high-quality, weather-resistant vinyl stickers. Perfect for your rig, toolbox, or laptop.',
     price: 800,
-    images: ['https://placehold.co/600x600.png'],
+    images: ['/logo.png'],
     category: 'Stickers',
     data_ai_hint: 'car stickers',
   },
