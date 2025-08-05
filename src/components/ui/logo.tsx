@@ -5,7 +5,7 @@ export function Logo({ className }: { className?: string }) {
   return (
     <div className={cn("relative", className)}>
       <Image 
-        src="/logo.png"
+        src="/merch-shop-logo.png"
         alt="4Real.KE Logo"
         width={150}
         height={50}
